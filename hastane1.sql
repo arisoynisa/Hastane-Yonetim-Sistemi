@@ -791,5 +791,3 @@ having count (a.id) >
 -- Sonucu toplam randevu sayısına göre (en çoktan başlayarak) sırala
 order by "Toplam Randevu Sayısı" desc; 
 
-
-DROP PROCEDURE IF EXISTS sp_create_prescription(integer,integer,integer,date,varchar,varchar,integer);
